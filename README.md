@@ -9,3 +9,21 @@ Here you'll find my solutions to various machine learning and deep learning prob
 TensorTonic is a platform where you can implement core algorithms of Machine Learning from scratch.
 
 This repository contains my personal solutions to these problems, automatically synchronized from the platform.
+
+
+<!-- tensortonic:start -->
+# Dhanush Nagisetti's TensorTonic Solutions
+
+Verified machine learning implementations completed on [TensorTonic](https://www.tensortonic.com/?utm_source=github&utm_medium=community&utm_campaign=solutions).
+
+<p align="center">
+  <img src="https://www.tensortonic.com/api/badge/dhanushnagisetti.svg" alt="TensorTonic Verified Solutions" width="100%" />
+</p>
+
+| Problem | Description |
+|---|---|
+| [Implement GELU Activation (Gaussian Error Linear Unit)](https://www.tensortonic.com/problems/gelu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the exact Gaussian Error Linear Unit activation element-wise with the erf function, with the formula and tests in the browser. |
+| [Mean Squared Error (MSE)](https://www.tensortonic.com/problems/mean-squared-error?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute mean squared error between predictions and targets by averaging their squared element-wise differences. |
+
+View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/dhanushnagisetti?utm_source=github&utm_medium=community&utm_campaign=solutions)
+<!-- tensortonic:end -->
