@@ -26,6 +26,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Choose a Neuron’s Activation](https://www.tensortonic.com/problems/autograd-l07-scalar-neuron-module?utm_source=github&utm_medium=community&utm_campaign=solutions) | Evaluate a supplied scalar PyTorch neuron in linear or tanh mode while preserving the input dtype and device. |
 | [Implement GELU Activation (Gaussian Error Linear Unit)](https://www.tensortonic.com/problems/gelu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the exact Gaussian Error Linear Unit activation element-wise with the erf function, with the formula and tests in the browser. |
 | [Mean Squared Error (MSE)](https://www.tensortonic.com/problems/mean-squared-error?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute mean squared error between predictions and targets by averaging their squared element-wise differences. |
+| [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/dhanushnagisetti?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
