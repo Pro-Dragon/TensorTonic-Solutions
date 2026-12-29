@@ -27,6 +27,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Implement GELU Activation (Gaussian Error Linear Unit)](https://www.tensortonic.com/problems/gelu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the exact Gaussian Error Linear Unit activation element-wise with the erf function, with the formula and tests in the browser. |
 | [Mean Squared Error (MSE)](https://www.tensortonic.com/problems/mean-squared-error?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute mean squared error between predictions and targets by averaging their squared element-wise differences. |
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
+| [Implement Softmax Function](https://www.tensortonic.com/problems/softmax-function?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement numerically stable softmax by shifting logits before exponentiation and normalizing probabilities. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/dhanushnagisetti?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
