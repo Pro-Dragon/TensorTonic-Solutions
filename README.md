@@ -31,6 +31,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
 | [Implement Softmax Function](https://www.tensortonic.com/problems/softmax-function?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement numerically stable softmax by shifting logits before exponentiation and normalizing probabilities. |
 | [Implement Tanh Activation](https://www.tensortonic.com/problems/tanh-activation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the hyperbolic tangent activation element-wise with outputs bounded between minus one and one. |
+| [Xavier Initialization](https://www.tensortonic.com/problems/xavier-initialization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Scale raw weights into the Xavier uniform range using a bound derived from fan-in and fan-out. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/dhanushnagisetti?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
